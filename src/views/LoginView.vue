@@ -1,3 +1,3 @@
 <template>
-    <h1>Iniciar Sesión</h1>
+  <h1>Iniciar sesión</h1>
 </template>

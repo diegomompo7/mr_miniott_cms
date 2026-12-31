@@ -4,7 +4,7 @@
     {
       "label": "prettier + lint + test + build",
       "type": "shell",
-      "command": "npm run format; if ($LASTEXITCODE -eq 0) { npm run lint }; if ($LASTEXITCODE -eq 0) { npm test }; if ($LASTEXITCODE -eq 0) { npm run build }; exit $LASTEXITCODE",
+      "command": "npm run format; if ($LASTEXITCODE -eq 0) { npm run lint }; if ($LASTEXITCODE -eq 0) { npm test }; if ($LASTEXITCODE -eq 0) { npm run build }; if ($LASTEXITCODE -eq 0) { npm run check:format }; if ($LASTEXITCODE -eq 0) { npm run check:lint }; exit $LASTEXITCODE",
       "options": {
         "shell": {
           "executable": "powershell.exe",

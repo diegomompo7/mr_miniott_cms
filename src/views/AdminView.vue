@@ -1,3 +1,3 @@
 <template>
-    <h1>Vídeos</h1>
+  <h1>Vídeos</h1>
 </template>
